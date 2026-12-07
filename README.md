@@ -12,10 +12,11 @@ Software Engineer with 2+ years of FTSE 100 production engineering experience at
 
 | Project | What It Does | Stack |
 | :--- | :--- | :--- |
+| **[Support Desk](https://github.com/D-Shah94/support-desk)** | Full-stack incident & ticket triage monorepo pairing a React/Vite UI with a layered Express/PostgreSQL REST API, JWT/bcrypt auth, IP rate limiting (10 req/15 min), automated migrations, and Vitest unit/DB-integration/smoke suites. | `Node.js` `Express` `React` `PostgreSQL` `JWT` `Vitest` |
+| **[RepoPulse](https://github.com/D-Shah94/RepoPulse)** | Containerised GitHub dependency auditing platform with ASP.NET Core API, 60-minute TTL `IMemoryCache` rate-limit protection, Blazor WebAssembly UI, EF Core persistence, and xUnit/Moq tests. | `C#` `.NET 8` `ASP.NET Core` `Blazor` `Docker` `xUnit` |
 | **[PSN Library Exporter](https://github.com/D-Shah94/psn-library-exporter)** | Local-first two-stage ETL pipeline: checkpoint-resumable JS DOM extractor (zero credentials, PII redaction) + Python reconciliation engine with ambiguity guards and wallet ledger accounting. | `Python` `pandas` `openpyxl` `JavaScript` `IGDB API` |
 | **[Job Application Portal Sync](https://github.com/D-Shah94/uc-worksearch-sync)** | Modular Python/Playwright CLI syncing Markdown/CSV/JSON trackers to a GOV.UK portal with idempotent anchor/ledger diffing, pre-save verification, and mocked Chromium E2E tests. | `Python` `Playwright` `pytest` |
-| **[RepoPulse](https://github.com/D-Shah94/RepoPulse)** | Containerised GitHub dependency auditing platform with ASP.NET Core API, Blazor WebAssembly UI, EF Core persistence, rate-limit caching, and xUnit/Moq tests. | `C#` `.NET 8` `ASP.NET Core` `Blazor` `Docker` `xUnit` |
-| **[Record Shop API](https://github.com/D-Shah94/RecordShopAPI)** | Inventory management REST API built with strict TDD, repository pattern, and custom validation middleware. | `C#` `ASP.NET Core` `EF Core` `SQL Server` `NUnit` `Moq` |
+| **[Record Shop API](https://github.com/D-Shah94/RecordShopAPI)** | Inventory management REST API in C# and .NET 8 built with strict TDD, repository pattern, and custom validation middleware. | `C#` `.NET 8` `ASP.NET Core` `EF Core` `SQL Server` `NUnit` `Moq` |
 
 ---
 
@@ -26,12 +27,12 @@ Software Engineer with 2+ years of FTSE 100 production engineering experience at
 | **Languages** | `C#` `Python` `JavaScript` `SQL` `Java` `Bash` `PowerShell` |
 | **Backend & Full-Stack** | `.NET 8` `ASP.NET Core` `Entity Framework Core` `Node.js` `Express` `React` `Blazor WebAssembly` `REST APIs` |
 | **Data & ETL** | `PostgreSQL` `SQL Server` `SQLite` `Apache Kafka (Confluent)` `pandas` `openpyxl` `Playwright` `BeautifulSoup` |
-| **Cloud, DevOps & Observability** | `AWS (S3, Lambda, EC2)` `Docker` `Linux` `GitLab CI` `GitHub Actions` `Jenkins` `Splunk` `Grafana` `Prometheus` `PagerDuty` |
+| **Cloud, DevOps & Observability** | `AWS (S3, Lambda, EC2)` `Docker` `Linux` `GitLab CI` `GitHub Actions` `Jenkins` `GoCD` `Splunk` `Grafana` `Prometheus` `PagerDuty` |
 | **Testing** | `NUnit` `xUnit` `Moq` `Vitest` `pytest` `TDD` |
 
 ---
 
 ## Focus
 
-- Building reliable backend services, ETL pipelines, and automated test suites in **C#/.NET**, **Python**, and **Node.js**.
-- Open to **Software, Backend, Full-Stack, Data, and Platform/DevOps Engineer** roles in **London (on-site/hybrid/remote)** or **UK Remote**.
+- Building reliable backend services, full-stack web applications, ETL pipelines, and automated test suites in **C#/.NET**, **Python**, and **Node.js/React**.
+- Open to **Software, Backend, Full-Stack, Data, and Platform/DevOps Engineer** roles in **London (on-site/hybrid/remote)** or **UK Remote** (British citizen, no sponsorship required).
